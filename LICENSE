@@ -1,0 +1,27 @@
+﻿
+---
+
+## 3) `.gitignore`
+
+```gitignore
+# Sistema / OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Editor
+.vscode/
+*.code-workspace
+
+# Build / dist
+dist/
+build/
+
+# Temp / logs
+*.log
+*.tmp
+
